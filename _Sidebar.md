@@ -1,3 +1,16 @@
 * [Home](https://github.com/RevonZev/minecraft-python-mcpy/wiki)
 * Features
-> * [Comment](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Comment)
+  * [Comment](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Comment)
+  * [Commands](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Commands)
+  * [Execute](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Execute)
+    * [As At](https://github.com/RevonZev/minecraft-python-mcpy/wiki/As-At)
+    * [Multi-Match](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Multi-Match)
+    * [Else](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Else)
+  * Scoreboard
+    * [Define](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Define-scoreboards)
+    * [Reset](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Reset-Scoreboard)
+    * [Set](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Set-Score)
+    * [Add](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Add-Score)
+    * [Subtract](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Subtract-Score)
+    * [Operations](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Score-Operations)
+    * [Store](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Store-Result)
