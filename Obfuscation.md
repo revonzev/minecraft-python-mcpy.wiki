@@ -12,3 +12,12 @@ To obfuscate a tag or string use
 obf tag_name
 ```
 Note: Any string that matches it will be obfuscated
+
+### Disable auto obfuscation for scoreboard objectives
+Add a new setting in `user_settings.json`.
+```
+"auto_obfuscate": true
+```
+if it is true, then it'll auto obfuscate any scoreboard objective you define with `score objective type "display"`.
+
+if it is false, then it won't. (Manual mode `obf string`.)
