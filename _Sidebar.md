@@ -16,7 +16,6 @@
     * [Store](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Store-Result)
     * [Note](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Scoreboard-Note)
   * [Function](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Function)
-    * [As Variables]()
   * [For Loop](https://github.com/RevonZev/minecraft-python-mcpy/wiki/For-Loop)
   * [Obfuscation](https://github.com/RevonZev/minecraft-python-mcpy/wiki/Obfuscation)
   * [Settings](https://github.com/RevonZev/minecraft-python-mcpy/wiki/User-Settings)
