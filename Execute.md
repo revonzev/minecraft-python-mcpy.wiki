@@ -5,5 +5,5 @@ in nether:
         say Your burn is in a whole other dimensions
 
 # Compile into:
-execute in nether if block ~ ~ ~ fire run say Your burn is in whole other dimensions
+execute in nether if block ~ ~ ~ fire run say Your burn is in a whole other dimensions
 ```
